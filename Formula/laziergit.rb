@@ -1,16 +1,16 @@
 class Laziergit < Formula
   desc "Native macOS app with lazygit's functionality"
   homepage "https://github.com/Siemko/laziergit"
-  version "0.5.0"
+  version "0.5.1"
   license "MIT"
 
   on_arm do
-    url "https://github.com/Siemko/laziergit/releases/download/v0.5.0/laziergit-0.5.0-darwin-arm64.tar.gz"
-    sha256 "227d5527ca5c6bc87e6f098aadcb15dce2144619cdb376bc7cad1d30c071624a"
+    url "https://github.com/Siemko/laziergit/releases/download/v0.5.1/laziergit-0.5.1-darwin-arm64.tar.gz"
+    sha256 "a656676d61fb351fe7ad4ece871489e9ec52557af9aa883af3108ebce644528e"
   end
   on_intel do
-    url "https://github.com/Siemko/laziergit/releases/download/v0.5.0/laziergit-0.5.0-darwin-amd64.tar.gz"
-    sha256 "69dcc6edf365f5baaea38b20073b8c61b541a4738bfbec21d5d6883774bb5208"
+    url "https://github.com/Siemko/laziergit/releases/download/v0.5.1/laziergit-0.5.1-darwin-amd64.tar.gz"
+    sha256 "6129552367535e35f9364810f204c62f0637e1d0dcd80d2d34f796fd037cb85c"
   end
 
   depends_on macos: :monterey
